@@ -24,6 +24,7 @@ const Counter = () => {
           Increment
         </button>
         <button
+          disabled={count <= 0}
           onClick={() => handleDicrement()}
           className="border px-2 py-1 rounded-md border-[#8C57FF] text-[#8C57FF]"
         >
